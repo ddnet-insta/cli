@@ -16,6 +16,7 @@ class Cli
     if @args_clone.empty?
       # interactive controller generation by default
       parse_controller_args([])
+      generate_controller
       exit 0
     end
 
